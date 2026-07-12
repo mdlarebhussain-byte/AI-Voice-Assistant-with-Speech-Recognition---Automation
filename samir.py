@@ -1,4 +1,4 @@
-
+import pyttsx3
 import pyttsx3
 import datetime
 import wikipedia
@@ -87,16 +87,38 @@ if __name__ == "__main__":
 
         elif ' open whatsapp' in query:
             webbrowser.open("whatsapp.com")
+            speak("whatsapp is opened")
         elif 'open gmail' in query:
             webbrowser.open("gmail.com")
+            speak("gmail is opened")
         elif 'open instagram' in query:
             webbrowser.open("instagram.com")
+            speak("instagram is opened")
         elif 'open facebook' in query:
             webbrowser.open("facebook.com")
+            speak("facebook is opened")
         elif 'open spotify' in query:
             webbrowser.open("spotify.com")
+            speak("spotify is opened")
         elif 'play a song' in query:
             webbrowser.open("https://youtu.be/O5gwxm3NxFU")
+            speak("playing a song")
+        elif 'open netflix' in query:
+            webbrowser.open("netflix.com")
+            speak("netflix is opened")
+        elif 'open prime video' in query:
+            webbrowser.open("primevideo.com")
+            speak("prime video is opened")
+        elif 'open hotstar' in query:
+            webbrowser.open("hotstar.com")
+            speak("hotstar is opened")
+        elif 'open telegram' in query:
+            webbrowser.open("telegram.com")
+            speak("telegram is opened")
+        elif 'open discord' in query:
+            webbrowser.open("discord.com")
+            speak("discord is opened")
+
         elif 'Exit':
             break
 
